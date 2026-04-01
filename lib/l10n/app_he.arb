@@ -1,0 +1,7 @@
+{
+  "@@locale": "he",
+  "appName": "מזהה צמחים AI",
+  "@appName": {
+    "description": "The name of the application"
+  }
+}
